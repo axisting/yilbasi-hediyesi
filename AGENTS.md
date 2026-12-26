@@ -10,7 +10,7 @@ Soruları tek seferde, numaralı ve seçenekli sor. "Fark etmez" derse varsayıl
 |---|---|---|---|
 | 1 | Hediyeyi alacak kişinin adı | `kisiler.m.ad` | M |
 | 2 | Senin adın | `kisiler.v.ad` | V |
-| 3 | İkinizin doğum günü (gün ve ay yeter) | `kisiler.*.dogum`, `"AY-GÜN"` | 1 Şubat, 1 Ocak |
+| 3 | İkinizin doğum günü (gün ve ay yeter) | `kisiler.*.dogum`, `"AY-GÜN"` | 14 Şubat, 1 Ocak |
 | 4 | Sayaç hangi günden başlasın, o gün ne oldu? | `baslangic`; etiketler `sayimAlt`, `birlikte` (`diller/`) | 20 Aralık |
 | 5 | Hangi çiçek: gül, lale, papatya, kiraz çiçeği, menekşe, orkide | `cicek` | gül |
 | 6 | Hangi çikolata: kalpli, bitter, beyaz, matcha, çilekli ya da özel bir ad | `cikolata`, `cikolataAdi` | kalpli |
