@@ -5,7 +5,7 @@ export default {
   // dogum: "AY-GÜN" (yıl yazma). Burç ve doğum günü kutlaması buradan hesaplanır.
   // sac: "uzun" | "kisa" | "kel"      sapka: "noel" | "bere" | "kep" | "nonla" | "yok"
   kisiler: {
-    m: { ad: "M", dogum: "02-14", gorunum: { sac: "uzun", sacRengi: "#4a2c1d", gozRengi: "#3f7d5a", tenRengi: "#f3c9a5", kazak: "#f4ead8", desen: "#c9303a", pantolon: "#5d7391", sapka: "bere", sapkaRengi: "#c9303a", gozluk: false, sakal: false } },
+    m: { ad: "M", dogum: "02-01", gorunum: { sac: "uzun", sacRengi: "#4a2c1d", gozRengi: "#3f7d5a", tenRengi: "#f3c9a5", kazak: "#f4ead8", desen: "#c9303a", pantolon: "#5d7391", sapka: "bere", sapkaRengi: "#c9303a", gozluk: false, sakal: false } },
     v: { ad: "V", dogum: "01-01", gorunum: { sac: "kisa", sacRengi: "#2b1d17", gozRengi: "#4b2f24", tenRengi: "#f3c9a5", kazak: "#1f7a55", desen: "#fff3dc", pantolon: "#2b3550", sapka: "noel", sapkaRengi: "#d8343c", gozluk: false, sakal: false } },
   },
 
