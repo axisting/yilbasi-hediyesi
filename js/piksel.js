@@ -252,7 +252,7 @@ export class Sahne {
       if (b > .93) { g.fillRect(x - 1, y, 3, 1); g.fillRect(x, y - 1, 1, 3); }
     }
     g.globalAlpha = kelepce(1 - p) * this.ayAlfa;
-    g.drawImage(ayCiz(), Math.round(W * .76 - 17), Math.round(H * (.12 + p * .4)));
+    g.drawImage(ayCiz(), Math.round(W * (W < 240 ? .9 : .76) - 17), Math.round(H * (.12 + p * .4)));
 
     const gun = kelepce((p - .3) * 1.6);
     if (gun > 0) {
@@ -281,7 +281,7 @@ export class Sahne {
       }
     }
     if (this.agacSus) agacCiz(g, W < 200 ? W - 58 : Math.round(W * .8) - 32, H - 84, t, this.agacSus());
-    if (this.fener) for (let i = 0; i < Math.max(2, W / 70 | 0); i++) fenerCiz(g, Math.round((i + .5) * 70 + (W % 70) / 2), 0, t, i);
+    if (this.fener) for (let i = 0; i < Math.max(2, W / 70 | 0); i++) { const x = Math.round((i + .5) * 70 + (W % 70) / 2); if (W < 240 || x > 200) fenerCiz(g, x, 0, t, i); } // geniş ekranda ikonların üstüne asma
     if (p < .6) { g.globalAlpha = .34 * (1 - p / .6); g.fillStyle = R.gece; g.fillRect(0, H - 40, W, 40); g.globalAlpha = 1; }
     this.cizen?.(g, W, H, t);
     this.karYagdir(t);

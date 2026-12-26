@@ -19,7 +19,7 @@ Soruları tek seferde, numaralı ve seçenekli sor. "Fark etmez" derse varsayıl
 | 9 | Hangi şehir (uzaktaysanız iki şehir) | `sehirler` | İstanbul |
 | 10 | İlişkiniz ne, nasıl hitap edersin? Mektuba girecek iki üç anı ya da özel söz | `icerik/*.js` | genel metin |
 | 11 | Kendi fotoğraf, video ve müziğini koyacak mısın? | `assets/`, `fotolar`, `videolar`, `muzik` | stok medya |
-| 12 | Çıkarılacak bölüm var mı? | `gizliUygulamalar`, `gizliEylemler` | yok |
+| 12 | Çıkarılacak bölüm var mı? | `gizliUygulamalar` (kodlar README'de; `kapsul` stickerlar, `zaman` zaman kapsülüdür), `gizliEylemler` | yok |
 
 ## 2. Düzenle
 

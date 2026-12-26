@@ -40,7 +40,7 @@ Sonra tarayıcıda `http://localhost:8000` adresine git. Ayarlarını denetlemek
 | `icerik/tr.js`, `icerik/vi.js` | Mektup, kartlar, çikolata notları, kuponlar, zaman kapsülü, dilekler, sticker yazıları |
 | `diller/tr.js`, `diller/vi.js` | Düğmeler, pencere adları, evdeki konuşmalar, burçlar |
 
-`gizliUygulamalar` için adlar: `mektup agac kure anilar film ev nisan cikolata kapsul bahce gece burc kupon not hayal zaman saril lixi`
+`gizliUygulamalar` için kodlar: `mektup` Mektup, `agac` Ağacı Süsle, `kure` Kar Küresi, `anilar` Anılar, `film` Film Şeridi, `ev` Evimiz, `nisan` Hediye Yakala, `cikolata` Çikolatalar, `kapsul` Stickerlar, `bahce` Bahçemiz, `gece` O Gece, `burc` Burçlar, `kupon` Kuponlar, `not` Notlar, `hayal` Dilek Listesi, `zaman` Zaman Kapsülü, `saril` Sarıl, `lixi` Lì Xì.
 
 Notlar, dilekler ve bahçe yalnızca kullanılan tarayıcıda saklanır; sunucu ve veritabanı yoktur.
 
