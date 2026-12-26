@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0a1730">
+<meta property="og:title" content="Sana bir hediye var…">
+<meta property="og:description" content="Küçük bir yılbaşı sürprizi seni bekliyor.">
+<title>Sana bir hediye var…</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9' shape-rendering='crispEdges'%3E%3Cpath fill='%23e5484d' d='M1 2h3v1h1V2h3v3H7v1H6v1H5v1H4V7H3V6H2V5H1z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/font/font.css">
+<link rel="stylesheet" href="css/stil.css">
+<link rel="stylesheet" href="css/uygulama.css">
+<link rel="stylesheet" href="css/yilbasi.css">
+</head>
+<body class="kapali">
+<canvas id="sahne" aria-hidden="true"></canvas>
+
+<div class="ust-sag">
+  <button id="dil" class="muzik" type="button" hidden></button>
+  <button id="muzik" class="muzik" type="button" aria-pressed="false">
+    <span class="muzik-ikon" aria-hidden="true"></span>
+    <span class="muzik-ad"></span>
+    <span class="dalga" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  </button>
+</div>
+
+<section id="kutu" data-t-aria="kutu">
+  <canvas id="kutu-tuval" aria-hidden="true"></canvas>
+  <button id="tut" type="button" aria-describedby="tut-yazi"><span class="gizli" data-t="kutuAc"></span></button>
+  <div class="tut-alt">
+    <p id="tut-yazi" aria-live="polite" data-t="basiliTut"></p>
+    <div class="kalpler" id="kalpler" aria-hidden="true"></div>
+  </div>
+  <button id="atla" class="yazi-dugme" type="button" hidden data-t="masaustuneGec"></button>
+</section>
+
+<main id="hikaye" hidden>
+  <section class="perde perde-ilk">
+    <div class="soz">
+      <p class="soz-ust" id="soz-ust"></p>
+      <p class="soz-alt" id="soz-alt"></p>
+      <p class="soz-son" id="soz-son" aria-hidden="true"><span id="soz-sabit"></span> <span class="kelime"><span id="kelime"></span><i class="imlec"></i></span></p>
+      <p class="gizli" id="soz-okuyucu"></p>
+    </div>
+    <div class="kaydir" id="kaydir"><span class="kaydir-yazi" data-t="asagiKaydir"></span><span aria-hidden="true"></span></div>
+  </section>
+  <section class="perde">
+    <div class="sayim">
+      <p class="sayim-ust" id="sayim-ust"></p>
+      <div class="sayac" data-sayac></div>
+      <p class="sayim-alt" data-t="sayimAlt"></p>
+    </div>
+  </section>
+  <section class="perde perde-kart">
+    <p class="kart-ipucu" id="kart-ipucu" data-t="yanaKaydir"></p>
+    <div class="kartlar" id="kartlar" tabindex="0" role="group" aria-labelledby="kart-ipucu"></div>
+  </section>
+  <section class="perde perde-bulusma"><p class="bulusma-yazi" data-t="bulusma"></p></section>
+  <section class="perde perde-gir">
+    <div class="gir"><p data-t="dunyaKurdum"></p><button id="gir" class="dugme buyuk" type="button" data-t="dunyayaGir"></button></div>
+  </section>
+</main>
+
+<section id="acilis" hidden><pre id="acilis-yazi"></pre></section>
+
+<div id="masa" hidden>
+  <div id="masa-sticker"></div>
+  <nav id="ikonlar" data-t-aria="masaustu"></nav>
+  <aside id="bilesen">
+    <div><p class="bilesen-ust" data-t="birlikte"></p><div class="sayac kucuk" data-sayac></div></div>
+    <p id="yeni-yil"></p>
+  </aside>
+  <p id="balon" hidden></p>
+  <div id="pencereler"></div>
+  <div id="menu" hidden></div>
+  <footer id="cubuk">
+    <button id="basla" type="button" aria-expanded="false" aria-controls="menu"></button>
+    <div id="acik" role="group" data-t-aria="acikPencereler"></div>
+    <div id="saat"></div>
+  </footer>
+</div>
+<div id="bildirim" role="status" aria-live="polite"></div>
+
+<noscript><p class="js-yok">Bu hediyeyi açmak için tarayıcında JavaScript açık olmalı.</p></noscript>
+<p id="yerel-uyari" class="js-yok" hidden>Bu sayfa dosyaya çift tıklayınca açılmaz. README dosyasındaki “Bilgisayarında dene” adımını izle.</p>
+<script>if (location.protocol === "file:") document.getElementById("yerel-uyari").hidden = false;</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

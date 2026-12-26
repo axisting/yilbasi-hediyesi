@@ -1,0 +1,63 @@
+/* Yılbaşı sürümünün ekleri */
+[data-dil="vi"] { --baslik: "VT323", "Trebuchet MS", sans-serif; --el: "Patrick Hand", "Segoe Print", cursive; }
+[data-dil="vi"] body { font-size: 20px; }
+canvas.stk { image-rendering: pixelated; }
+.ust-sag { position: fixed; z-index: 9000; top: calc(env(safe-area-inset-top, 0px) + 10px); right: max(12px, env(safe-area-inset-right, 0px)); display: flex; gap: 8px; }
+.ust-sag .muzik { position: static; }
+.muzik-ad { max-width: 34vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kaydir .kaydir-yazi { all: unset; }
+.bulusma-yazi { white-space: pre-line; }
+.js-yok { color: var(--pembe); }
+#yeni-yil { border-top: 2px dashed #a9c3dd; padding-top: 8px; font-size: 18px; text-align: center; color: var(--koyu-gul); }
+#saat { display: flex; gap: 12px; white-space: nowrap; line-height: 1; }
+#saat span { display: grid; justify-items: center; } #saat small { font: 14px/1 var(--baslik); }
+@media (min-width: 720px) { #ikonlar { max-width: calc(100% - 260px); } }
+
+/* Ortak: pikselden üretilen stickerlar eskiden resimdi */
+.kagit canvas { justify-self: center; }
+.kagit .stk { width: 176px; height: auto; }
+.cikolata-izgara canvas, .cikolata-izgara img { width: 60px; height: auto; transition: transform .15s steps(3); }
+.cikolatalar { background: #fdf0dc; }
+.hedef .stk { position: relative; width: 78%; height: auto; }
+.ornek .stk { width: 76px; height: 76px; padding: 8px; border-radius: 50%; border: 4px solid var(--peri); background: #fff; }
+.ornek.altin .stk { border-color: #c78a00; background: #ffe48f; } .ornek.tuzak .stk { border: 5px dashed #c4152b; background: #ffc3c9; }
+.oyun-menu > .stk { height: 140px; max-height: 24dvh; width: auto; }
+.vitrin .stk, .kapsul-kart .stk { width: 100%; height: 100%; }
+.vitrin button:disabled .stk { filter: brightness(0); opacity: .16; }
+.ev-sticker .stk { width: 100%; height: auto; filter: drop-shadow(4px 5px 0 rgb(16 34 64 / .4)); }
+
+/* Kar küresi */
+.kure { min-height: 100%; display: grid; justify-items: center; align-content: center; gap: 16px; padding: 18px 16px 24px; text-align: center; background: linear-gradient(#14284b, #2c5686); color: var(--pembe); }
+.kure canvas { width: min(420px, 82vw, 40dvh); height: auto; image-rendering: pixelated; touch-action: none; cursor: grab; }
+.kure p { min-height: 3.6em; display: grid; place-items: center; max-width: 32ch; font: 600 30px/1.15 var(--el); }
+
+/* Ağaç süsleme */
+.agac { min-height: 100%; display: flex; flex-direction: column; background: linear-gradient(#0a1730, #25507f 70%, #f6fbff 70%); }
+.agac-sahne { flex: 1 1 300px; min-height: 280px; display: grid; place-items: center; padding: 14px; }
+.agac-sahne canvas { height: min(100%, 58dvh); max-height: 520px; max-width: 100%; width: auto; image-rendering: pixelated; touch-action: none; cursor: pointer; }
+.agac-panel { flex: none; padding: 12px 14px 16px; display: grid; gap: 12px; justify-items: center; text-align: center; background: var(--beyaz); border-top: 3px solid var(--mor); }
+.suslukler { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.suslukler button { width: 54px; height: 54px; display: grid; place-items: center; border: 3px solid var(--mor); background: #dff1ff; }
+.suslukler [aria-pressed="true"] { background: var(--altin); }
+
+/* Lì xì */
+.lixi { min-height: 100%; padding: 20px 16px 28px; display: grid; gap: 18px; align-content: start; justify-items: center; text-align: center; background: #a81e2c; color: #fff1cf; }
+.lixi h3 { color: var(--altin); }
+.lixi-mesaj { min-height: 96px; width: min(520px, 100%); display: grid; place-items: center; padding: 14px 18px; background: #fff6df; color: #7d1420; border: 4px solid #e9b04a; font-size: 22px; text-wrap: balance; }
+.zarflar { display: grid; grid-template-columns: repeat(4, minmax(0, 96px)); gap: 14px; }
+.zarflar button { aspect-ratio: 5 / 7; border: 3px solid #7d1420; background: linear-gradient(#e5404d 0 26%, #d8343c 26%); box-shadow: 4px 4px 0 rgb(60 6 14 / .5); display: grid; place-items: center; color: var(--altin); font-size: 30px; padding: 0; animation: salin 3s ease-in-out infinite alternate; }
+.zarflar button:nth-child(even) { animation-delay: -1.4s; }
+.zarflar button.acik { background: #8a1a26; animation: none; opacity: .75; }
+@keyframes salin { from { rotate: -2deg; } to { rotate: 2deg; } }
+
+/* Film: yerel videolar */
+.kare video { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+.afis { aspect-ratio: 16 / 10; } .afis video { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .85; }
+.hayal-eylem { align-items: center; }
+.saat-notu { font-size: 16px; }
+
+/* Dar ekranda müzik adı gizlenir; üst sıra sayaç ve dil düğmesine kalır. */
+@media (max-width: 719px) {
+  .ust-sag:has(#dil:not([hidden])) .muzik-ad, .masada .muzik-ad { display: none; }
+  #yeni-yil { border: 0; padding: 0; font-size: 15px; white-space: nowrap; }
+}

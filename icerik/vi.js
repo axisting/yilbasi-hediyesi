@@ -1,0 +1,70 @@
+// NỘI DUNG CÁ NHÂN (tiếng Việt). Kişisel yazıların Vietnamcası; anahtarlar icerik/tr.js ile aynıdır.
+// {M} người nhận, {V} người tặng, {cicek}/{Cicek} hoa, {cikolata}/{Cikolata} sô cô la, {yil} năm mới.
+export default {
+  giris: {
+    ust: "{M} ơi,", alt: "Năm mới này mình đã làm cho bạn một thế giới nhỏ.", sabit: "Bạn là",
+    kelimeler: ["bông hoa nở giữa mùa đông", "chiếc chăn ấm nhất", "ngôi sao trên đỉnh cây thông", "người mình nhường viên sô cô la cuối cùng", "cô phù thủy tóc rối đáng yêu nhất"],
+    son: "điều ước năm mới của mình",
+  },
+  kartlar: [
+    { baslik: "Nụ cười của bạn", yazi: "Điều duy nhất làm mình thấy ấm khi tuyết rơi." },
+    { baslik: "Tin nhắn của bạn", yazi: "Lý do mình cứ cười một mình mỗi khi điện thoại rung." },
+    { baslik: "Bạn vào buổi sáng", yazi: "Tóc rối như phù thủy, mắt còn lim dim. Vậy mà mình ngắm mãi không chán." },
+    { baslik: "Những điều nhỏ bé", yazi: "Một cốc sô cô la nóng, một chiếc chăn cho hai người, và bạn." },
+    { baslik: "Ngày mai", yazi: "Tờ lịch thay đổi. Người mình muốn ở bên thì không." },
+  ],
+  mektup: {
+    zarf: "Gửi {M}", hitap: "{M} thân yêu,",
+    paragraflar: [
+      "Năm mới đến, ai cũng viết những danh sách thật dài. Danh sách của mình năm nay rất ngắn: được cười cùng bạn nhiều hơn.",
+      "Điều đẹp nhất mình nhớ về năm qua là những lúc trò chuyện với bạn mà quên cả thời gian. Một buổi tối bình thường, qua lời bạn kể, cũng thành một câu chuyện.",
+      "Năm mới, mình chúc bạn thật nhiều sức khỏe, thật nhiều tiếng cười, những buổi sáng nhẹ nhõm và {cikolata} ăn mãi không hết. Còn cho mình, mình ước được là người bạn tựa vào khi mệt và gọi đầu tiên khi vui.",
+      "Món quà này không vừa một chiếc hộp, nên mình làm cho bạn cả một thế giới nhỏ. Trong đó có tuyết, có ánh đèn, và góc nào cũng có bạn.",
+      "Chúc mừng năm mới. Thật may vì có bạn.",
+    ],
+    imza: "{V}",
+  },
+  not: { baslik: "{V} viết", metin: "Cuốn sổ này là của bạn.\n\nBạn có thể viết điều ước, những bộ phim sẽ xem đêm giao thừa, những nơi muốn đến trong năm mới.\n\nMình viết dòng đầu tiên nhé:\n1. Cười thật nhiều.\n\nPhần còn lại là của bạn." },
+  cikolataNotlari: [
+    "Viên sô cô la này để nhắc bạn hôm nay hãy dịu dàng với chính mình.", "Nụ cười của bạn ngọt hơn mọi thứ trong hộp này.", "Ly cà phê đầu tiên của năm mới, mình mời.",
+    "Có tuyết hay không, ở bên bạn đâu cũng là cổ tích mùa đông.", "Hôm nay bạn đã làm đủ tốt rồi.", "Mình để dành bóng đèn sáng nhất trên cây thông cho bạn.",
+    "Nếu lạnh, cứ để tay vào túi áo mình.", "Một ngày nào đó mình cùng đắp người tuyết thật nhé. Mũi bằng cà rốt.", "Nói chuyện với bạn xong là hết mệt.",
+    "Lời nhắn hay nhất bạn vẫn chưa mở đâu. Tiếp tục nhé.", "Bạn cười là mình cũng cười theo, không cưỡng được.", "Mình lại dùng điều ước của mình cho bạn rồi.",
+    "Cuối một ngày tệ, hãy nhắn cho mình trước tiên.", "Mình thích cả những sáng bạn tóc rối như phù thủy.", "Quyết định đúng nhất năm nay: bắt đầu nói chuyện với bạn.",
+    "Mình nhường bạn chiếc bánh quy cuối cùng. Chuyện nghiêm túc đấy.", "Lúc nào bạn muốn kể, mình cũng nghe.", "Mình chọn {cicek} vì nó giống bạn.",
+    "Năm mới, ít nhất một lần mình cùng ngắm bình minh nhé.", "Hôm nay bạn uống nước chưa? Uống một cốc đi nào.", "Chuyện bình thường nhất qua lời bạn kể cũng thành hay.",
+    "Năm nay quyền chọn nhạc hoàn toàn thuộc về bạn.", "Ước gì bạn nhìn thấy mình qua đôi mắt của mình.", "Lời nhắn cuối: Thật may vì có {M}. Năm mới sẽ rất hợp với bạn.",
+  ],
+  cikolataSon: "Bạn đã mở hết sô cô la rồi! Mình nợ bạn một hộp {cikolata} thật nhé.",
+  kuponlar: [
+    { ad: "Sô cô la nóng", not: "Hai cốc, thật nhiều bọt. Mình pha và mình rửa cốc." }, { ad: "Đêm xem phim", not: "Bạn chọn phim, mình không có quyền phản đối." },
+    { ad: "Một cái ôm thật lâu", not: "Lâu bao nhiêu là do bạn quyết định." }, { ad: "Phiếu “Bạn đúng”", not: "Thắng ngay một cuộc tranh luận." },
+    { ad: "Bữa sáng", not: "Được phép đến với mái tóc phù thủy." }, { ad: "Đi dạo dưới tuyết", not: "Không có tuyết thì đổi thành đi ăn kem." },
+    { ad: "Một bó {cicek}", not: "Không cần lý do, vào ngày bạn muốn." }, { ad: "Phiếu vạn năng", not: "Bất cứ điều gì bạn muốn. Thật đấy." },
+  ],
+  koleksiyonSon: "Bạn đã sưu tập đủ sticker! Phần thưởng: một cái ôm không hồi kết.",
+  kapsul: {
+    zarf: "{yil}", hitap: "Lá thư đầu tiên của năm mới",
+    paragraflar: ["Nếu bạn đang đọc những dòng này thì lịch đã sang trang. Chào {yil}!", "Hãy chỉ mang theo những điều đẹp của năm cũ: nụ cười, sự bướng bỉnh và những ước mơ. Điều gì nặng quá thì cứ để lại đây.", "Dù năm nay mang đến điều gì, mình vẫn ở đây để chúc mừng hoặc lắng nghe bạn.", "Mình đã ước điều đầu tiên rồi. Chắc bạn đoán được."],
+    imza: "Chúc mừng năm mới, {V}",
+    sozler: ["Đừng kéo nơ, chưa đến lúc đâu.", "Soi dưới đèn cũng không đọc được, mình thử rồi.", "Kiên nhẫn chút nhé. Năm mới đang đến.", "Lá thư này sẽ mở vào năm mới."],
+  },
+  dilekler: ["Chúc bạn năm mới luôn đầy ắp tiếng cười.", "Mong những câu trả lời bạn tìm sẽ tự tìm đến bạn.", "Mong mỗi buổi sáng đều có một niềm vui nhỏ.", "Mong bạn đi được chuyến đi đã hoãn bấy lâu.", "Khi mệt, mong luôn có một bờ vai ở gần bạn.", "Mong bài hát bạn thích luôn vang lên đúng lúc.", "Mong ít nhất một ước mơ của bạn thành thật trong năm nay.", "Bạn ước chưa? Quả cầu nghe thấy rồi đấy."],
+  hayaller: [{ metin: "Uống sô cô la nóng trong ngôi nhà gỗ phủ tuyết", cizim: "kar" }, { metin: "Lạc giữa ánh đèn của một thành phố mới", cizim: "sehir" }, { metin: "Đi dạo bên bờ biển", cizim: "deniz" }, { metin: "Bắt gặp một ngôi sao băng", cizim: "yildiz" }, { metin: "Nhiều năm sau vẫn ngồi cười trên chiếc ghế ấy", cizim: "yaslan" }],
+  sarilSonu: "Mùa đông coi như đã qua.",
+  lixi: ["Một năm đầy ắp tiếng cười!", "Sức khỏe dồi dào, vạn sự bình an.", "Túi đầy, tim cũng đầy.", "Tin vui bạn chờ sẽ đến trong năm nay.", "Một nơi mới, một chuyến đi mới đang chờ bạn.", "Hôm nay may mắn nhân đôi!", "Những người bạn thương luôn ở gần.", "Giải đặc biệt: một hộp {cikolata}!"],
+  masaSoz: {
+    m: ["Tuyết rơi kìa!", "{Cikolata} đâu rồi?", "Tóc mình có giống phù thủy không?", "Cây thông đẹp quá!", "Coi chừng mình ném tuyết đấy.", "Còn bao lâu nữa đến năm mới?"],
+    v: ["Mình mang {cicek} cho bạn này.", "Bạn có lạnh không?", "Quàng khăn của mình đi.", "Bạn trang trí cây, mình ngắm.", "Bạn mở quà chưa?", "Hôm nay bạn cũng xinh lắm."],
+  },
+  sticker: {
+    kalbimiz: ["Trái tim chung", "Hai người, một trái tim."], sarilma: ["Cái ôm", "Cách chống rét tốt nhất."], hediye: ["Món quà", "Nơ hơi lệch, tình cảm thì đủ."],
+    cikolata: ["{Cikolata}", "Chia đôi thì calo giảm một nửa."], cicek: ["{Cicek}", "Nở giữa trời tuyết."], agac: ["Cây thông", "Đừng đếm đèn, ngủ quên đấy."],
+    "kardan-adam": ["Người tuyết", "Chụp ảnh trước khi tan nhé."], zencefil: ["Bánh gừng", "Ăn chân trước hay đầu trước?"], kakao: ["Sô cô la nóng", "Bọt dính trên mũi kìa."],
+    yildiz: ["Ngôi sao", "Đỉnh cây thông dành cho nó."], can: ["Chuông", "Chuông reo, năm mới đến gần."], corap: ["Tất Giáng Sinh", "Luôn mất một chiếc."],
+    penguen: ["Chim cánh cụt", "Lạch bạch nhưng quyết tâm."], geyik: ["Tuần lộc", "Chiếc mũi soi sáng đường đi."], "kar-tanesi": ["Bông tuyết", "Không có cái thứ hai. Giống như bạn."],
+    mum: ["Nến", "Thổi và ước đi."], uyku: ["Chế độ ngủ", "Năm phút nữa thôi."], "yeni-uyanmis": ["Phù thủy buổi sáng", "Tóc bay tứ tung mà vẫn xinh."],
+    sampiyon: ["Nhà vô địch", "Cúp đã về nhà."], kartopu: ["Ném tuyết", "Chạy mau!"], dans: ["Khiêu vũ", "Phòng nhỏ, niềm vui lớn."],
+    "cicek-veren": ["Tặng bạn này", "{Cicek}, không cần lý do."], "beraber-uyku": ["Mơ đẹp nhé", "Khoảnh khắc yên tĩnh nhất năm."],
+  },
+};
